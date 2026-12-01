@@ -1,0 +1,21 @@
+/* ===== v28 — celular mais bonito =====
+   - tudo em preto e branco (sem o azul/lilás dos botões)
+   - foto do perfil mais baixa pra o nome e as tags aparecerem sem rolar tanto
+   - o pill de letras ganhou um espaço só dele (antes ficava por cima da tela)
+   - cantos e brilho de vidro mais caprichados */
+@media(max-width:760px){
+  body.mobile #vscreen{height:calc(100vh - 296px);height:calc(100dvh - 296px);filter:grayscale(1);
+    box-shadow:0 0 0 1px rgba(255,255,255,.85),0 0 22px rgba(255,255,255,.35),0 14px 34px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.5)}
+  body.mobile #vscreen .home{padding:12px 14px 14px;zoom:1.08}
+  body.mobile #vscreen .image-wrap{height:142px;border-radius:14px}
+  body.mobile #vscreen .image-wrap img{object-position:48% 28%!important}
+  body.mobile #vscreen .hero-card{gap:10px}
+  body.mobile #vscreen .hero-copy h2{font-size:30px;margin:4px 0 6px}
+  body.mobile #vscreen .hero-copy p{font-size:12px;line-height:1.5}
+  body.mobile #vscreen .sec-star{top:8px;right:8px;transform:scale(.9);transform-origin:100% 0}
+  body.mobile .ly-pill{bottom:calc(256px + env(safe-area-inset-bottom));filter:grayscale(1)}
+  body.mobile .vol-hud{box-shadow:0 0 0 1px rgba(255,255,255,.8),0 0 18px rgba(255,255,255,.3),0 8px 22px rgba(0,0,0,.45)}
+  body.mobile .pad button{border-color:rgba(255,255,255,.5);box-shadow:0 0 14px rgba(255,255,255,.18),inset 0 1px 0 rgba(255,255,255,.55)}
+  /* aviso de troféu menor, pra não cobrir o nome */
+  body.mobile .toasts>*{transform:scale(.8);transform-origin:50% 0}
+}
