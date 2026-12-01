@@ -1,5 +1,7 @@
 /* ===== v26 — exclusivo ✦ : tilt da carta holográfica + rastro de brilhos no cursor ===== */
 (function () {
+  const clk = document.querySelector('#sysClock b');
+  if (clk) { const tick = () => { clk.textContent = new Date().toLocaleTimeString('pt-BR', {hour: '2-digit', minute: '2-digit'}); }; tick(); setInterval(tick, 20000); }
   const B = document.body, REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine = matchMedia('(pointer: fine)').matches && matchMedia('(min-width: 901px)').matches;
   if (!fine) return;
@@ -17,7 +19,7 @@
   }
   if (card && !REDUCE) addEventListener('pointermove', e => {
     if (e.pointerType === 'touch') return;
-    px = e.clientX; py = e.clientY; card.classList.add('hc-live');
+    px = e.clientX; py = e.clientY; if (px > 520) { if (card._on) { card._on = 0; hc.style.cssText = ''; } return; } card._on = 1;
     if (!raf) raf = requestAnimationFrame(tilt);
   }, { passive: true });
 

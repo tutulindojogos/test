@@ -8,16 +8,16 @@
   transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;will-change:transform;font-family:"DM Mono",monospace}
 .hc>*{position:relative;z-index:2}
 /* folha holográfica (só cinza/pérola) que acompanha o ponteiro */
-.hc .hc-foil{position:absolute;inset:-30%;z-index:1;mix-blend-mode:overlay;opacity:.7;
-  background:conic-gradient(from 0deg at var(--mx,50%) var(--my,40%),#fff,#7c7c84,#f2f2f5,#55555c,#ffffff,#9c9ca4,#e9e9ee,#6a6a72,#fff);filter:saturate(0)}
-.hc .hc-glit{position:absolute;inset:0;z-index:1;opacity:.55;mix-blend-mode:screen;
+.hc .hc-foil{position:absolute;inset:-30%;z-index:1;opacity:.28;
+  background:conic-gradient(from 0deg at var(--mx,50%) var(--my,40%),#fff,#7c7c84,#f2f2f5,#55555c,#ffffff,#9c9ca4,#e9e9ee,#6a6a72,#fff);}
+.hc .hc-glit{position:absolute;inset:0;z-index:1;opacity:.5;
   background:radial-gradient(circle at 20% 30%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 70% 18%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 44% 66%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 84% 78%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 12% 84%,#fff 0 1px,transparent 1.6px);
   background-size:38px 41px,53px 47px,61px 59px,43px 57px,67px 51px;background-position:var(--gx,0) var(--gy,0)}
-.hc .hc-shine{position:absolute;inset:0;z-index:3;pointer-events:none;mix-blend-mode:soft-light;
-  background:radial-gradient(circle at var(--mx,50%) var(--my,30%),rgba(255,255,255,.95),transparent 55%)}
+.hc .hc-shine{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:.35;
+  background:radial-gradient(circle at var(--mx,50%) var(--my,30%),rgba(255,255,255,.9),transparent 55%)}
 .hc-top{display:flex;justify-content:space-between;font-size:7.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.85;margin-bottom:8px}
 .hc-pic{position:relative;height:118px;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.85),0 0 0 4px rgba(0,0,0,.45),0 0 16px rgba(255,255,255,.4);background:#111}
-.hc-pic img{display:block;width:100%;height:100%;object-fit:cover;object-position:47% 40%;filter:grayscale(1) contrast(1.08)}
+.hc-pic img{display:block;width:100%;height:100%;object-fit:cover;object-position:47% 40%}
 .hc-ring{position:absolute;inset:0;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,.18),transparent 30%,rgba(0,0,0,.35))}
 .hc-name{margin-top:10px;font:italic 700 21px/1 "Cormorant Garamond",serif;letter-spacing:.01em;text-shadow:0 0 10px rgba(255,255,255,.8)}
 .hc-sub{margin-top:3px;font-size:8px;letter-spacing:.16em;text-transform:uppercase;opacity:.8}
@@ -25,7 +25,6 @@
 .hc-foot{display:flex;justify-content:space-between;font-size:7px;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
 /* brilho passeando de leve quando ninguém mexe */
 @keyframes hcIdle{0%,100%{--mx:30%}50%{--mx:70%}}
-.holo:not(.hc-live) .hc{animation:hcSway 7s ease-in-out infinite alternate}
 @keyframes hcSway{from{transform:rotateX(3deg) rotateY(-7deg)}to{transform:rotateX(-3deg) rotateY(7deg)}}
 body.lite .holo .hc{animation:none!important}
 body.lite .hc .hc-glit{display:none}
@@ -33,3 +32,11 @@ body.lite .hc .hc-glit{display:none}
 /* rastro de brilhos */
 #sparkTrail{position:fixed;inset:0;z-index:9999;pointer-events:none}
 @media(max-width:900px){.holo{display:none}}
+
+/* relógio do sistema (adesivo arrastável) */
+.stk.s9{left:17.5vw;top:3.2vh;display:grid;gap:1px;padding:8px 16px 9px;border-radius:16px;color:#fff;text-align:center;rotate:-3deg;
+  background:linear-gradient(145deg,rgba(255,255,255,.3),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.7);
+  box-shadow:0 0 18px rgba(255,255,255,.25),inset 0 1px 0 rgba(255,255,255,.8)}
+.stk.s9 b{font:italic 700 30px/1 "Cormorant Garamond",serif;letter-spacing:.02em;text-shadow:0 0 12px rgba(255,255,255,.8)}
+.stk.s9 i{font:500 7.5px "DM Mono",monospace;letter-spacing:.22em;text-transform:uppercase;font-style:normal;opacity:.8}
+@media(max-width:900px){.stk.s9{display:none}}

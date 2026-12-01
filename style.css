@@ -221,7 +221,7 @@ body:before{opacity:.35}
 .psp-top{padding:26px 150px 4px}
 .cap{width:78px;height:13px;top:2.2%;border-radius:8px;background:linear-gradient(180deg,#e6e7ea,#8b8d93)}
 .cap.l{left:10.5%;transform:rotate(-30deg)}.cap.r{right:10.5%;left:auto;transform:rotate(30deg)}
-.bg{background:url(assets/bg.jpg?v=5) 50% 15%/cover no-repeat;filter:grayscale(1) brightness(.42) contrast(1.05);transform-origin:50% 30%;animation:drift 45s ease-in-out infinite alternate}
+.bg{background:url(assets/bg.jpg?v=4) 50% 15%/cover no-repeat;filter:grayscale(1) brightness(.42) contrast(1.05);transform-origin:50% 30%;animation:drift 45s ease-in-out infinite alternate}
 @keyframes drift{from{transform:scale(1.04)}to{transform:scale(1.12) translate(-1.5%,1%)}}
 body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,transparent 42%,rgba(0,0,0,.6))}
 /* parte de trás (baseada na foto do PSP-1000) */
@@ -267,7 +267,7 @@ body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;back
 .shine{inset:-50%;width:auto;height:auto;transform:none;will-change:transform,opacity;
   background:radial-gradient(circle,rgba(249,249,249,.2),transparent 32%),radial-gradient(circle,transparent 26%,rgba(0,0,0,.5) 62%)}
 .slice:after{background:conic-gradient(from 315deg,rgba(246,246,246,.6),transparent 70deg,rgba(0,0,0,.6) 190deg,transparent 290deg,rgba(246,246,246,.6))}
-.bg{background:linear-gradient(rgba(0,0,0,.58),rgba(0,0,0,.58)),url(assets/bg.jpg?v=5) 50% 15%/cover no-repeat;filter:none;will-change:transform}
+.bg{background:linear-gradient(rgba(0,0,0,.58),rgba(0,0,0,.58)),url(assets/bg.jpg?v=4) 50% 15%/cover no-repeat;filter:none;will-change:transform}
 body.moving .bg{animation-play-state:paused}
 .rig{will-change:transform}
 
@@ -294,7 +294,7 @@ body.flat #vscreen{left:50%;top:50%;transform-origin:center;transform:translate(
 
 /* ===== v9: tela maior, fundo, guia de botões ===== */
 body{background:transparent}
-.bg{background:linear-gradient(rgba(0,0,0,.22),rgba(0,0,0,.22)),url(assets/bg.jpg?v=5) 68% 25%/cover no-repeat}
+.bg{background:linear-gradient(rgba(0,0,0,.22),rgba(0,0,0,.22)),url(assets/bg.jpg?v=4) 68% 25%/cover no-repeat}
 #vscreen{width:720px;height:405px}
 #vscreen .home{padding:14px 22px 8px}
 #vscreen .profile-head{padding-bottom:8px}#vscreen .mini-avatar{width:46px;height:46px}
@@ -632,7 +632,7 @@ body.moving .grain,body.moving .fly,body.moving .ticker span{animation-play-stat
 
 /* ===== v4: fonte aesthetic, vídeo novo, sem borboletas ===== */
 .fly{display:none!important}
-.bg{background:#000 url(assets/bg.jpg?v=5) center/cover no-repeat;animation:none;transform:none}
+.bg{background:#000 url(assets/bg.jpg?v=4) center/cover no-repeat;animation:none;transform:none}
 .bg video{object-position:50% 50%;filter:grayscale(1) contrast(1.1) brightness(.85)}
 .bg:after{background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 45%,rgba(0,0,0,.45))}
 h1,h2,.fx,.boot-title,.ld-title{font-family:"Cormorant Garamond",serif!important;font-style:italic;font-weight:700;letter-spacing:.02em}
@@ -641,7 +641,7 @@ h1,h2,.fx,.boot-title,.ld-title{font-family:"Cormorant Garamond",serif!important
 body,p,.link-card strong{font-family:Inter,Arial,sans-serif}
 
 /* ===== v5: wallpaper visível (sem filtro duplo, mais claro) ===== */
-.bg{filter:none!important;background:#111 url(assets/bg.jpg?v=5) center/cover no-repeat}
+.bg{filter:none!important;background:#111 url(assets/bg.jpg?v=4) center/cover no-repeat}
 .bg video{filter:grayscale(1) brightness(1.7) contrast(1.15)!important;object-position:50% 50%}
 .bg:after{background:linear-gradient(180deg,rgba(0,0,0,.18),transparent 40%,rgba(0,0,0,.25))!important}
 body:after{background:radial-gradient(ellipse at 50% 45%,transparent 55%,rgba(0,0,0,.4))!important}
@@ -679,7 +679,7 @@ h1,h2,.fx,.boot-title,.ld-title{font-style:normal!important;font-weight:600!impo
 /* moodboard atrás do Vita + chaveiro pendurado */
 .moodboard{position:fixed;inset:0;z-index:-1;pointer-events:none}
 .pol{position:absolute;margin:0;width:150px;padding:9px 9px 28px;background:#fafafa;box-shadow:0 14px 30px rgba(0,0,0,.45)}
-.pol .ph{height:150px;background:url(assets/bg.jpg?v=5) center/cover;filter:grayscale(1) contrast(1.15)}
+.pol .ph{height:150px;background:url(assets/bg.jpg?v=4) center/cover;filter:grayscale(1) contrast(1.15)}
 .pol figcaption{position:absolute;left:0;right:0;bottom:6px;text-align:center;font:italic 600 15px "Cormorant Garamond",serif;color:#222}
 .tape{position:absolute;top:-11px;left:50%;width:62px;height:20px;margin-left:-31px;background:rgba(255,255,255,.7);transform:rotate(-4deg);box-shadow:0 1px 4px rgba(0,0,0,.2)}
 .p1{left:3vw;top:15vh;transform:rotate(-8deg)}.p2{right:3vw;bottom:16vh;transform:rotate(7deg)}.p3{right:6vw;top:11vh;transform:rotate(4deg);width:120px}.p3 .ph{height:120px}
