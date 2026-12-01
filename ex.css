@@ -31,6 +31,32 @@ body.lite .hc .hc-glit{display:none}
 @media(prefers-reduced-motion:reduce){.holo .hc{animation:none!important}}
 /* rastro de brilhos */
 #sparkTrail{position:fixed;inset:0;z-index:9999;pointer-events:none}
+/* cursor de vidro (só no PC, some no modo leve) */
+.cur-dot,.cur-ring{position:fixed;left:0;top:0;z-index:10000;pointer-events:none;opacity:0;transition:opacity .2s;will-change:transform}
+.cur-dot{width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.55),0 0 8px #fff}
+.cur-ring{width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.9);box-shadow:0 0 0 1px rgba(0,0,0,.28),inset 0 0 8px rgba(255,255,255,.25);
+  background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.28),rgba(255,255,255,.04) 60%)}
+.cur-ring:after{content:"";position:absolute;inset:0;border-radius:50%;transition:transform .25s cubic-bezier(.3,1.5,.5,1),background .2s;background:rgba(255,255,255,0)}
+html.ccur .cur-dot,html.ccur .cur-ring{opacity:1}
+html.ccur.ccur,html.ccur.ccur body,html.ccur.ccur body *{cursor:none!important}
+.cur-ring.hot:after{transform:scale(1.55);background:rgba(255,255,255,.2);box-shadow:0 0 0 1px rgba(255,255,255,.9)}
+.cur-ring.press:after{transform:scale(.6)}
+body.pol-hover .cur-ring:after{transform:scale(1.35);border-radius:10px}
+body.pol-drag .cur-ring:after{transform:scale(.8);background:rgba(255,255,255,.3)}
+body.lite .cur-dot,body.lite .cur-ring{display:none}
+/* moldura HUD: cantos finos + marcas, estático (custo zero) */
+.hud{position:fixed;inset:9px;z-index:3;pointer-events:none;
+  --c:rgba(255,255,255,.55);
+  background:
+    linear-gradient(var(--c),var(--c)) 0 0/22px 1px no-repeat,linear-gradient(var(--c),var(--c)) 0 0/1px 22px no-repeat,
+    linear-gradient(var(--c),var(--c)) 100% 0/22px 1px no-repeat,linear-gradient(var(--c),var(--c)) 100% 0/1px 22px no-repeat,
+    linear-gradient(var(--c),var(--c)) 0 100%/22px 1px no-repeat,linear-gradient(var(--c),var(--c)) 0 100%/1px 22px no-repeat,
+    linear-gradient(var(--c),var(--c)) 100% 100%/22px 1px no-repeat,linear-gradient(var(--c),var(--c)) 100% 100%/1px 22px no-repeat}
+.hud:before,.hud:after{content:"+";position:absolute;font:300 13px/1 "DM Mono",monospace;color:var(--c);top:50%;margin-top:-7px}
+.hud:before{left:-3px}.hud:after{right:-3px}
+.hud i{position:absolute;left:50%;transform:translateX(-50%);font:500 7px "DM Mono",monospace;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.5);font-style:normal;white-space:nowrap}
+.hud .t{top:-1px}.hud .b{bottom:30px}
+@media(max-width:900px){.hud{display:none}}
 @media(max-width:900px){.holo{display:none}}
 
 /* relógio do sistema (adesivo arrastável) */

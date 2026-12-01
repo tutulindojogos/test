@@ -1,11 +1,14 @@
 /* ===== v29 — interface do celular (refeita) =====
-   preto e branco · dock de abas embaixo · faixa de navegação · deslizar pro lado · sem gamepad na tela */
+   dock de abas embaixo · faixa de navegação · deslizar pro lado · sem gamepad na tela */
+/* o GIF do Cloud já é preto e branco: filtro em cima de GIF animado refaz o efeito em todo quadro e pesa (principalmente no celular) */
+.image-wrap img,.mini-avatar img{filter:none!important}
+
 @media(max-width:760px){
   body.mobile .pad{display:none!important}
-  body.mobile #vscreen{height:calc(100vh - 132px - env(safe-area-inset-bottom));height:calc(100dvh - 132px - env(safe-area-inset-bottom));filter:grayscale(1);
+  body.mobile #vscreen{height:calc(100vh - 132px - env(safe-area-inset-bottom));height:calc(100dvh - 132px - env(safe-area-inset-bottom));
     box-shadow:0 0 0 1px rgba(255,255,255,.85),0 0 24px rgba(255,255,255,.35),0 16px 36px rgba(0,0,0,.55)}
   body.mobile .vol-hud{bottom:calc(14px + env(safe-area-inset-bottom));box-shadow:0 0 0 1px rgba(255,255,255,.8),0 0 18px rgba(255,255,255,.3),0 8px 22px rgba(0,0,0,.45)}
-  body.mobile .ly-pill{bottom:calc(82px + env(safe-area-inset-bottom));filter:grayscale(1)}
+  body.mobile .ly-pill{bottom:calc(82px + env(safe-area-inset-bottom))}
   body.mobile .toasts>*{transform:scale(.8);transform-origin:50% 0}
 
   /* conteúdo rolável: deixa espaço pro dock e só rola na vertical */
