@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:13:29.599Z",
+ "updated": "2026-12-15T13:40:37.679Z",
  "total": 177,
  "now": null,
  "games": [
@@ -68,17 +68,17 @@
   {
    "appid": 480,
    "name": "Spacewar",
-   "hours2w": 28
-  },
-  {
-   "appid": 2767030,
-   "name": "Marvel Rivals",
-   "hours2w": 10
+   "hours2w": 34
   },
   {
    "appid": 578080,
    "name": "PUBG: BATTLEGROUNDS",
    "hours2w": 6
+  },
+  {
+   "appid": 730,
+   "name": "Counter-Strike 2",
+   "hours2w": 0
   }
  ]
 }
