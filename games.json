@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:28:02.594Z",
+ "updated": "2026-12-19T20:50:28.903Z",
  "total": 179,
  "now": "Outlast",
  "games": [
@@ -71,14 +71,14 @@
    "hours2w": 61
   },
   {
+   "appid": 238320,
+   "name": "Outlast",
+   "hours2w": 5
+  },
+  {
    "appid": 578080,
    "name": "PUBG: BATTLEGROUNDS",
    "hours2w": 2
-  },
-  {
-   "appid": 761890,
-   "name": "Albion Online",
-   "hours2w": 1
   }
  ]
 }
