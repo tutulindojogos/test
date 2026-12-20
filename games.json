@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T20:50:28.903Z",
+ "updated": "2026-12-20T03:29:18.132Z",
  "total": 179,
- "now": "Outlast",
+ "now": null,
  "games": [
   {
    "appid": 730,
@@ -73,7 +73,7 @@
   {
    "appid": 238320,
    "name": "Outlast",
-   "hours2w": 5
+   "hours2w": 7
   },
   {
    "appid": 578080,
