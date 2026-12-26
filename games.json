@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T04:25:44.086Z",
+ "updated": "2026-12-26T12:21:48.050Z",
  "total": 183,
- "now": "Bayonetta",
+ "now": null,
  "games": [
   {
    "appid": 730,
@@ -68,7 +68,7 @@
   {
    "appid": 480,
    "name": "Spacewar",
-   "hours2w": 40
+   "hours2w": 39
   },
   {
    "appid": 238320,
@@ -78,7 +78,7 @@
   {
    "appid": 460790,
    "name": "Bayonetta",
-   "hours2w": 5
+   "hours2w": 7
   }
  ]
 }
