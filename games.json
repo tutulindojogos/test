@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:10:54.567Z",
+ "updated": "2027-01-01T14:26:46.042Z",
  "total": 183,
  "now": null,
  "games": [
@@ -71,14 +71,14 @@
    "hours2w": 21
   },
   {
-   "appid": 480,
-   "name": "Spacewar",
-   "hours2w": 8
-  },
-  {
    "appid": 238320,
    "name": "Outlast",
    "hours2w": 7
+  },
+  {
+   "appid": 2495100,
+   "name": "Hello Kitty Island Adventure",
+   "hours2w": 1
   }
  ]
 }
